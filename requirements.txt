@@ -1,0 +1,15 @@
+flask
+opencv-python
+numpy<2
+ultralytics
+pyttsx3
+pywin32
+tensorflow
+# face_recognition>=1.3.0  # Optional - requires dlib which needs CMake
+speechrecognition
+pytesseract
+requests
+pillow
+cvzone
+mediapipe
+protobuf==3.20.3
